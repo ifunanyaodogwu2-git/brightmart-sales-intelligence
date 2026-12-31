@@ -1,0 +1,5 @@
+Payment_Method,orders,units,sales,revenue_share_pct,average_order_value
+Card,246,1015,224917.82,26.33,914.30
+Cash,253,1076,217676.13,25.49,860.38
+POS,255,954,216036.08,25.29,847.20
+Bank Transfer,246,973,195491.30,22.89,794.68
